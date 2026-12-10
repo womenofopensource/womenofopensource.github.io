@@ -3,7 +3,7 @@
 	{% if url[1] != '' %}
 	{% assign platform = url[0] | remove: '_url' | replace: '-', ' ' | capitalize | replace: 'Github', 'GitHub' | replace: 'Linkedin', 'LinkedIn' | replace: 'Youtube', 'YouTube' %}
 	<li class="socials__item">
-		<a href="{{ url[1] }}" target="_blank" rel="noopener noreferrer" class="socials__item__link" aria-label="{{ platform }} (opens in new tab)">
+		<a href="{{ url[1] }}" target="_blank" rel="noopener noreferrer{% if url[0] == 'mastodon_url' %} me{% endif %}" class="socials__item__link" aria-label="{{ platform }} (opens in new tab)">
 			{% if url[0] == 'x_url' %}
 			{% include x-icon.html %}
 			{% else %}

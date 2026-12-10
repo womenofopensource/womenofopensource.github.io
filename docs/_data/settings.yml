@@ -57,6 +57,7 @@ contact_settings:
 social_settings:
   facebook_url: 'https://facebook.com/WomenOfOpenSource'
   x_url: 'https://x.com/WomenOfOS'
+  mastodon_url: 'https://hachyderm.io/@womenofopensource'
   instagram_url: 'https://instagram.com/WomenOfOpenSource'
   snapchat_url: ''
   youtube_url: ''
