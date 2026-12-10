@@ -39,6 +39,10 @@
 	<meta property="og:description" content="{{ page.description | strip_html | xml_escape }}" />
 	<meta property="og:image" content="{{ page.featured_image | default: site.data.settings.basic_settings.default_social_image | absolute_url }}" />
 
+	<!-- Fediverse author attribution (shown on Mastodon link previews) -->
+	<meta name="fediverse:creator" content="@womenofopensource@hachyderm.io">
+
+
 	{% if site.data.settings.font_settings.font_embed %}
 	<!-- Font Embed Code -->
 	{{ site.data.settings.font_settings.font_embed }}
