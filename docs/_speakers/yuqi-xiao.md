@@ -4,7 +4,7 @@ name: Yuqi Xiao (uki)
 pronouns: she/they
 slug: yuqi-xiao
 tagline: Research student in biomedical engineering 
-description: Doctoral research student at Oxford and open source avcodate, speaking about open source in education and academic research.
+description: Doctoral research student at Oxford and open source advocate, speaking about open source in education and academic research.
 featured_image: '/images/speakers/yuqi-xiao.jpg'
 location: United Kingdom
 languages:
