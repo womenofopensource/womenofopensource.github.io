@@ -6,7 +6,7 @@ slug: vaishali-sirimalla
 tagline: Software Engineer, Open Source Contributor & Developer Community Builder
 description: Vaishali Sirimalla is a software engineer, open source contributor, and developer community builder passionate about technology, accessibility, and helping others get started with open source.
 featured_image: "/images/speakers/vaishali-sirimalla.jpg"
-location: Mumbai, India
+location: India
 employer: Zeus Learning
 languages:
   - English
