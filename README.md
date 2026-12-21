@@ -2,6 +2,10 @@
 
 Welcome! This repository holds the source code for the [Women of Open Source website](https://womenofopensource.org/), a community platform supporting women who contribute to open source projects.
 
+<!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
+[![All Contributors](https://img.shields.io/badge/all_contributors-16-orange.svg?style=flat-square)](#contributors-)
+<!-- ALL-CONTRIBUTORS-BADGE:END -->
+
 ## Overview
 
 The site is built with [Jekyll](https://jekyllrb.com/) and hosted on [GitHub Pages](https://pages.github.com/). It uses Markdown for content and includes collections for speakers, partners, and blog posts.
@@ -180,6 +184,47 @@ Please note that this project follows our [Code of Conduct](CODE_OF_CONDUCT.md).
 - **Issues**: Open an issue for bugs or feature requests
 - **Discussions**: Use GitHub Discussions for questions
 - **Community**: Connect with us through our main community channels
+
+## Contributors ✨
+
+Thanks goes to these wonderful people who have contributed speaker profiles, code, design, documentation, and more. This project follows the [all-contributors](https://github.com/all-contributors/all-contributors) specification ([emoji key](https://allcontributors.org/docs/en/emoji-key)):
+
+<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
+<!-- prettier-ignore-start -->
+<!-- markdownlint-disable -->
+<table>
+  <tbody>
+    <tr>
+      <td align="center" valign="top" width="14.28%"><a href="https://www.ruthcheesley.co.uk"><img src="https://avatars.githubusercontent.com/u/2930593?v=4?s=100" width="100px;" alt="Sīlavāpi Cheesley"/><br /><sub><b>Sīlavāpi Cheesley</b></sub></a><br /><a href="https://github.com/womenofopensource/womenofopensource.github.io/commits?author=RCheesley" title="Code">💻</a> <a href="#design-RCheesley" title="Design">🎨</a> <a href="https://github.com/womenofopensource/womenofopensource.github.io/commits?author=RCheesley" title="Documentation">📖</a> <a href="#infra-RCheesley" title="Infrastructure (Hosting, Build-Tools, etc)">🚇</a> <a href="https://github.com/womenofopensource/womenofopensource.github.io/commits?author=RCheesley" title="Tests">⚠️</a> <a href="#a11y-RCheesley" title="Accessibility">️️️️♿️</a> <a href="#maintenance-RCheesley" title="Maintenance">🚧</a> <a href="#security-RCheesley" title="Security">🛡️</a> <a href="#content-RCheesley" title="Content">🖋</a> <a href="https://github.com/womenofopensource/womenofopensource.github.io/pulls?q=is%3Apr+reviewed-by%3ARCheesley" title="Reviewed Pull Requests">👀</a> <a href="#projectManagement-RCheesley" title="Project Management">📆</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/urgetolearn"><img src="https://avatars.githubusercontent.com/u/131844481?v=4?s=100" width="100px;" alt="Chinmayi D S"/><br /><sub><b>Chinmayi D S</b></sub></a><br /><a href="#content-urgetolearn" title="Content">🖋</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/ukistatemachine"><img src="https://avatars.githubusercontent.com/u/54855916?v=4?s=100" width="100px;" alt="uki"/><br /><sub><b>uki</b></sub></a><br /><a href="#content-ukistatemachine" title="Content">🖋</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/atarora"><img src="https://avatars.githubusercontent.com/u/5163715?v=4?s=100" width="100px;" alt="Atita Arora"/><br /><sub><b>Atita Arora</b></sub></a><br /><a href="#content-atarora" title="Content">🖋</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://volkswagenchick.com/"><img src="https://avatars.githubusercontent.com/u/20327232?v=4?s=100" width="100px;" alt="AmyJune Hineline"/><br /><sub><b>AmyJune Hineline</b></sub></a><br /><a href="#content-AmyJuneH" title="Content">🖋</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/clara0699"><img src="https://avatars.githubusercontent.com/u/326521917?v=4?s=100" width="100px;" alt="clara0699"/><br /><sub><b>clara0699</b></sub></a><br /><a href="#content-clara0699" title="Content">🖋</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://5elementslearning.dev/"><img src="https://avatars.githubusercontent.com/u/61235494?v=4?s=100" width="100px;" alt="Pallavi Sharma"/><br /><sub><b>Pallavi Sharma</b></sub></a><br /><a href="#content-rpallavisharma" title="Content">🖋</a></td>
+    </tr>
+    <tr>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/Brilly-Bohyun"><img src="https://avatars.githubusercontent.com/u/102973953?v=4?s=100" width="100px;" alt="Bohyun Choi"/><br /><sub><b>Bohyun Choi</b></sub></a><br /><a href="#content-Brilly-Bohyun" title="Content">🖋</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/lfraleigh"><img src="https://avatars.githubusercontent.com/u/76703586?v=4?s=100" width="100px;" alt="Lori Fraleigh"/><br /><sub><b>Lori Fraleigh</b></sub></a><br /><a href="#content-lfraleigh" title="Content">🖋</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="http://fastwonderblog.com"><img src="https://avatars.githubusercontent.com/u/1304299?v=4?s=100" width="100px;" alt="Dawn Foster"/><br /><sub><b>Dawn Foster</b></sub></a><br /><a href="#content-geekygirldawn" title="Content">🖋</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/peculiaruc"><img src="https://avatars.githubusercontent.com/u/35475543?v=4?s=100" width="100px;" alt="Peculiar C. Umeh"/><br /><sub><b>Peculiar C. Umeh</b></sub></a><br /><a href="#content-peculiaruc" title="Content">🖋</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="http://www.lornajane.net"><img src="https://avatars.githubusercontent.com/u/172607?v=4?s=100" width="100px;" alt="Lorna Jane Mitchell"/><br /><sub><b>Lorna Jane Mitchell</b></sub></a><br /><a href="#content-lornajane" title="Content">🖋</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://thulieblack.github.io"><img src="https://avatars.githubusercontent.com/u/66913810?v=4?s=100" width="100px;" alt="V Thulisile Sibanda"/><br /><sub><b>V Thulisile Sibanda</b></sub></a><br /><a href="#content-thulieblack" title="Content">🖋</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://erioldoesdesign.github.io/"><img src="https://avatars.githubusercontent.com/u/11681324?v=4?s=100" width="100px;" alt="Eriol Fox"/><br /><sub><b>Eriol Fox</b></sub></a><br /><a href="#content-Erioldoesdesign" title="Content">🖋</a></td>
+    </tr>
+    <tr>
+      <td align="center" valign="top" width="14.28%"><a href="http://mcelaney.me"><img src="https://avatars.githubusercontent.com/u/4404929?v=4?s=100" width="100px;" alt="Mo McElaney"/><br /><sub><b>Mo McElaney</b></sub></a><br /><a href="#content-mmcelaney" title="Content">🖋</a></td>
+      <td align="center" valign="top" width="14.28%"><a href="https://github.com/Vaishali021103"><img src="https://avatars.githubusercontent.com/u/115771510?v=4?s=100" width="100px;" alt="Vaishali Sirimalla"/><br /><sub><b>Vaishali Sirimalla</b></sub></a><br /><a href="#content-Vaishali021103" title="Content">🖋</a></td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- markdownlint-restore -->
+<!-- prettier-ignore-end -->
+
+<!-- ALL-CONTRIBUTORS-LIST:END -->
+
+Contributions of any kind are welcome! To add a contributor, comment on an issue or pull request with `@all-contributors please add @username for contributions` (for example `content`, `code`, or `doc`).
 
 ## License
 
