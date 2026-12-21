@@ -1,0 +1,170 @@
+{
+  "projectName": "womenofopensource.github.io",
+  "projectOwner": "womenofopensource",
+  "repoType": "github",
+  "repoHost": "https://github.com",
+  "files": [
+    "README.md"
+  ],
+  "imageSize": 100,
+  "commit": false,
+  "commitConvention": "none",
+  "contributorsPerLine": 7,
+  "contributors": [
+    {
+      "login": "RCheesley",
+      "name": "Sīlavāpi Cheesley",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2930593?v=4",
+      "profile": "https://www.ruthcheesley.co.uk",
+      "contributions": [
+        "code",
+        "design",
+        "doc",
+        "infra",
+        "test",
+        "a11y",
+        "maintenance",
+        "security",
+        "content",
+        "review",
+        "projectManagement"
+      ]
+    },
+    {
+      "login": "urgetolearn",
+      "name": "Chinmayi D S",
+      "avatar_url": "https://avatars.githubusercontent.com/u/131844481?v=4",
+      "profile": "https://github.com/urgetolearn",
+      "contributions": [
+        "content"
+      ]
+    },
+    {
+      "login": "ukistatemachine",
+      "name": "uki",
+      "avatar_url": "https://avatars.githubusercontent.com/u/54855916?v=4",
+      "profile": "https://github.com/ukistatemachine",
+      "contributions": [
+        "content"
+      ]
+    },
+    {
+      "login": "atarora",
+      "name": "Atita Arora",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5163715?v=4",
+      "profile": "https://github.com/atarora",
+      "contributions": [
+        "content"
+      ]
+    },
+    {
+      "login": "AmyJuneH",
+      "name": "AmyJune Hineline",
+      "avatar_url": "https://avatars.githubusercontent.com/u/20327232?v=4",
+      "profile": "https://volkswagenchick.com/",
+      "contributions": [
+        "content"
+      ]
+    },
+    {
+      "login": "clara0699",
+      "name": "clara0699",
+      "avatar_url": "https://avatars.githubusercontent.com/u/326521917?v=4",
+      "profile": "https://github.com/clara0699",
+      "contributions": [
+        "content"
+      ]
+    },
+    {
+      "login": "rpallavisharma",
+      "name": "Pallavi Sharma",
+      "avatar_url": "https://avatars.githubusercontent.com/u/61235494?v=4",
+      "profile": "https://5elementslearning.dev/",
+      "contributions": [
+        "content"
+      ]
+    },
+    {
+      "login": "Brilly-Bohyun",
+      "name": "Bohyun Choi",
+      "avatar_url": "https://avatars.githubusercontent.com/u/102973953?v=4",
+      "profile": "https://github.com/Brilly-Bohyun",
+      "contributions": [
+        "content"
+      ]
+    },
+    {
+      "login": "lfraleigh",
+      "name": "Lori Fraleigh",
+      "avatar_url": "https://avatars.githubusercontent.com/u/76703586?v=4",
+      "profile": "https://github.com/lfraleigh",
+      "contributions": [
+        "content"
+      ]
+    },
+    {
+      "login": "geekygirldawn",
+      "name": "Dawn Foster",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1304299?v=4",
+      "profile": "http://fastwonderblog.com",
+      "contributions": [
+        "content"
+      ]
+    },
+    {
+      "login": "peculiaruc",
+      "name": "Peculiar C. Umeh",
+      "avatar_url": "https://avatars.githubusercontent.com/u/35475543?v=4",
+      "profile": "https://github.com/peculiaruc",
+      "contributions": [
+        "content"
+      ]
+    },
+    {
+      "login": "lornajane",
+      "name": "Lorna Jane Mitchell",
+      "avatar_url": "https://avatars.githubusercontent.com/u/172607?v=4",
+      "profile": "http://www.lornajane.net",
+      "contributions": [
+        "content"
+      ]
+    },
+    {
+      "login": "thulieblack",
+      "name": "V Thulisile Sibanda",
+      "avatar_url": "https://avatars.githubusercontent.com/u/66913810?v=4",
+      "profile": "https://thulieblack.github.io",
+      "contributions": [
+        "content"
+      ]
+    },
+    {
+      "login": "Erioldoesdesign",
+      "name": "Eriol Fox",
+      "avatar_url": "https://avatars.githubusercontent.com/u/11681324?v=4",
+      "profile": "https://erioldoesdesign.github.io/",
+      "contributions": [
+        "content"
+      ]
+    },
+    {
+      "login": "mmcelaney",
+      "name": "Mo McElaney",
+      "avatar_url": "https://avatars.githubusercontent.com/u/4404929?v=4",
+      "profile": "http://mcelaney.me",
+      "contributions": [
+        "content"
+      ]
+    },
+    {
+      "login": "Vaishali021103",
+      "name": "Vaishali Sirimalla",
+      "avatar_url": "https://avatars.githubusercontent.com/u/115771510?v=4",
+      "profile": "https://github.com/Vaishali021103",
+      "contributions": [
+        "content"
+      ]
+    }
+  ],
+  "skipCi": true
+}
