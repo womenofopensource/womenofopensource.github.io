@@ -1,0 +1,33 @@
+# Blog categories, in the order they are shown.
+# A post uses the slug, e.g. `category: community-spotlight`.
+# The two colours are for the swirl artwork, shown when a post has no photo.
+
+- slug: news
+  title: News
+  description: What's happening in the community, from new projects to milestones.
+  background: '#132930'
+  swirl: '#4d6a74'
+
+- slug: events
+  title: Events
+  description: Meetups, conferences and where to find us, before and after.
+  background: '#5a4396'
+  swirl: '#8d76c6'
+
+- slug: community-spotlight
+  title: Community spotlight
+  description: Introduce a member, their projects and how they got here.
+  background: '#755BB5'
+  swirl: '#a995d6'
+
+- slug: resources
+  title: Resources
+  description: Guides, templates and tips other people can use straight away.
+  background: '#e4def3'
+  swirl: '#a995d6'
+
+- slug: perspectives
+  title: Perspectives
+  description: Your own experience or point of view on working in open source.
+  background: '#2A2F36'
+  swirl: '#755BB5'

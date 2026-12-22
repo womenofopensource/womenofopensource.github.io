@@ -1,0 +1,74 @@
+---
+layout: default
+title: Contribute to the blog
+description: How to contribute a post to the Women of Open Source blog, with or without GitHub.
+featured_image: /images/news/fosdem-woos-meetup.jpg
+permalink: /blog/contribute/
+---
+
+<section class="hero hero--single">
+
+	<div class="hero__image" style="background-image: url({{ page.featured_image | relative_url }})">
+		<div class="hero__overlay"></div>
+	</div>
+
+	<div class="wrap">
+
+		<h1>Contribute to the blog</h1>
+		<p>Every post is a contribution to an open source project. Share what you know, what you've learned or who you admire.</p>
+
+	</div>
+
+</section>
+
+<section class="listing">
+
+	<div class="wrap">
+
+		<div class="contribute-routes">
+
+			<div class="contribute-route">
+				<h2>I'm happy using GitHub</h2>
+				<p>Add your post and open a pull request. Anyone can do this.</p>
+				<ol>
+					<li>Copy our post template.</li>
+					<li>Write your post and add a photo. If you don't have one, we'll use our swirl artwork.</li>
+					<li>Add yourself as the author.</li>
+					<li>Open a pull request, and we'll review it with you.</li>
+				</ol>
+				<a class="button" href="https://github.com/womenofopensource/womenofopensource.github.io/blob/main/docs/_posts/README.md">Open the contribution guide</a>
+				<p>It helps to have a <a href="https://github.com/womenofopensource/womenofopensource.github.io/blob/main/docs/_speakers/README.md">speaker profile</a> too, so readers can find out more about you.</p>
+			</div>
+
+			<div class="contribute-route">
+				<h2>I'd like a hand</h2>
+				<p>You don't need to know GitHub. Members can ask someone to mentor them through it.</p>
+				<ol>
+					<li>Post in the members' forum with your idea.</li>
+					<li>Ask for a mentor to help with the pull request.</li>
+					<li>Work through it together, at your own pace.</li>
+				</ol>
+				<a class="button" href="{{ '/application/' | relative_url }}">Apply to join us</a>
+				<p>The forum is for members, so if you haven't joined yet, start with an application.</p>
+			</div>
+
+		</div>
+
+		<h2>What could you contribute?</h2>
+		<dl class="contribute-ideas">
+			{% for category in site.data.blog_categories %}
+			<div>
+				<dt>{{ category.title }}</dt>
+				<dd>{{ category.description }}</dd>
+			</div>
+			{% endfor %}
+		</dl>
+
+		<div class="contribute-consent">
+			<h2>Writing about someone else?</h2>
+			<p>Ask them first. Conversations in our community are confidential, so please get a clear yes from anyone you name, quote or picture before you share your post.</p>
+		</div>
+
+	</div>
+
+</section>

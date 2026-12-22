@@ -1,0 +1,11 @@
+{%- comment -%} A titled list of posts. Needs include.title and include.posts. {%- endcomment -%}
+{% if include.posts.size > 0 %}
+<div class="person-posts">
+	<h2>{{ include.title }}</h2>
+	<ul>
+		{% for post in include.posts %}
+		<li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> {% include category-link.html slug=post.category %}</li>
+		{% endfor %}
+	</ul>
+</div>
+{% endif %}

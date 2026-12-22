@@ -45,11 +45,11 @@ bundle exec jekyll serve --port 4000        # http://local.womenofopensource.org
 - `_data/settings.yml` — site-wide settings incl. contact-form config
 - `_layouts/` — `default`, `page`, `post`, `speaker`, `partner`
 - `_includes/` — reusable partials (`header`, `footer`, `socials`, `contact-form`)
-- `_posts/` — news/blog posts, `YYYY-MM-DD-title.md` → `/news/:slug`
+- `_posts/` — blog posts, `YYYY-MM-DD-title.md` → `/blog/:slug` (see `_posts/README.md`)
 - `_speakers/` — speaker profiles → `/speakers/:slug`
 - `_partners/` — partner/sponsor profiles → `/partners/:slug`
 - `_sass/` — SCSS (mobile-first; use responsive mixins)
-- `speakers/index.html`, `news/index.html`, `partners/index.html` — directory/listing pages
+- `speakers/index.html`, `blog/index.html`, `partners/index.html` — directory/listing pages
 - `js/personal.js` — site JS **source**. The site loads the minified `js/personal-min.js`
   (like `plugins-min.js`), so after editing `personal.js` you MUST regenerate the minified file:
   `cd docs && npx terser js/personal.js -c -m -o js/personal-min.js`
@@ -63,8 +63,8 @@ Layouts are applied automatically per collection via `defaults` in `_config.yml`
   per-collection fields like speaker name/location/expertise).
 - Use `relative_url` filters on internal links/assets so `baseurl` is respected.
 - In layouts use `{{ content }}` (not `{{ page.content }}`).
-- Pagination only works from the site root — listing pages use `site.posts`, not `paginator.posts`.
-- News listing is paginated: `paginate: 6`, path `/news/page:num/`.
+- Blog categories live in `_data/blog_categories.yml`. Post authors are speaker slugs, or a file in
+  `_data/authors/` for people without a speaker profile.
 
 ## Integrations
 

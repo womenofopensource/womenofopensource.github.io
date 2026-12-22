@@ -1,0 +1,18 @@
+{%- comment -%}
+Looks up a person by slug, in the speakers directory first and then in
+_data/authors/<slug>.yml (for authors without a speaker profile).
+Sets person_name (nil if nobody matches), person_url, person_photo and person_tagline.
+{%- endcomment -%}
+{%- assign person_url = nil -%}
+{%- assign person_photo = nil -%}
+{%- assign person = site.speakers | where: "slug", include.slug | first -%}
+{%- if person -%}
+	{%- assign person_url = person.url | relative_url -%}
+	{%- assign person_photo = person.featured_image -%}
+{%- else -%}
+	{%- assign person = site.data.authors[include.slug] -%}
+	{%- assign person_url = person.website -%}
+	{%- assign person_photo = person.photo -%}
+{%- endif -%}
+{%- assign person_name = person.name -%}
+{%- assign person_tagline = person.tagline -%}

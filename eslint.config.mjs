@@ -23,6 +23,7 @@ export default [
         Event: "readonly",
         getComputedStyle: "readonly",
         Set: "readonly",
+        URLSearchParams: "readonly",
         // Libraries loaded globally by the theme
         $: "readonly",
         jQuery: "readonly",

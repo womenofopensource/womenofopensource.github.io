@@ -1,0 +1,22 @@
+{%- comment -%}
+Author photos and names for include.post, falling back to the organisation.
+{%- endcomment -%}
+{%- assign byline_names = "" -%}
+{%- assign byline_photos = "" -%}
+{%- for slug in include.post.authors -%}
+	{%- include person.html slug=slug -%}
+	{%- if person_name -%}
+		{%- capture byline_name -%}{%- if person_url -%}<a href="{{ person_url }}">{{ person_name | escape }}</a>{%- else -%}{{ person_name | escape }}{%- endif -%}{%- endcapture -%}
+		{%- unless byline_names == "" -%}{%- assign byline_names = byline_names | append: ", " -%}{%- endunless -%}
+		{%- assign byline_names = byline_names | append: byline_name -%}
+		{%- if person_photo -%}
+			{%- capture byline_photos -%}{{ byline_photos }}<img class="avatar" src="{{ person_photo | relative_url }}" alt="" loading="lazy">{%- endcapture -%}
+		{%- endif -%}
+	{%- endif -%}
+{%- endfor -%}
+{%- if byline_names == "" -%}{%- assign byline_names = site.data.settings.basic_settings.site_title -%}{%- endif -%}
+{%- if byline_photos == "" -%}{%- assign byline_photos = '<span class="avatar avatar--swirl"></span>' -%}{%- endif -%}
+<div class="byline">
+	{{ byline_photos }}
+	<p>{{ byline_names }}<br><time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: "%-d %B %Y" }}</time>{% if include.minutes %}, {{ include.minutes }} minute read{% endif %}</p>
+</div>

@@ -140,6 +140,13 @@ layout: default
 				</div>
 				{% endif %}
 
+				{% assign first_name = page.name | split: ' ' | first %}
+				{% assign written_title = 'Written by ' | append: first_name %}
+				{% assign written_posts = site.posts | where_exp: "post", "post.authors contains page.slug" %}
+				{% assign featured_posts = site.posts | where_exp: "post", "post.features contains page.slug" %}
+				{% include person-posts.html title=written_title posts=written_posts %}
+				{% include person-posts.html title="Featured in" posts=featured_posts %}
+
 			</div>
 
 		</div>

@@ -1,0 +1,2 @@
+{%- assign category = site.data.blog_categories | where: "slug", include.slug | first -%}
+{%- if category -%}<a class="category" href="{{ '/blog/' | relative_url }}?category={{ category.slug }}">{{ category.title }}</a>{%- endif -%}
