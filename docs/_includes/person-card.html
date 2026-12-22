@@ -1,0 +1,13 @@
+{%- comment -%} "Written by" and "Featured in this post" cards. Needs include.slug and include.label. {%- endcomment -%}
+{%- include person.html slug=include.slug -%}
+{%- if person_name -%}
+<aside class="person-card" aria-label="{{ include.label }}: {{ person_name | escape }}">
+	{% if person_photo %}<img class="avatar" src="{{ person_photo | relative_url }}" alt="" loading="lazy">{% else %}<span class="avatar avatar--swirl"></span>{% endif %}
+	<div class="person-card__text">
+		<p class="person-card__label">{{ include.label }}</p>
+		<p class="person-card__name">{{ person_name | escape }}</p>
+		{% if person_tagline %}<p>{{ person_tagline | escape }}</p>{% endif %}
+	</div>
+	{% if person_url %}<a class="button" href="{{ person_url }}">{% if person.collection == "speakers" %}Speaker profile{% else %}Website{% endif %}<span class="sr-only"> for {{ person_name | escape }}</span></a>{% endif %}
+</aside>
+{%- endif -%}

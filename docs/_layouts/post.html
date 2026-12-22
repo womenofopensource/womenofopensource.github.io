@@ -2,31 +2,72 @@
 layout: default
 ---
 
+{%- assign minutes = content | strip_html | number_of_words | divided_by: 200 | at_least: 1 -%}
+{%- assign category = site.data.blog_categories | where: "slug", page.category | first -%}
+
 <section class="hero hero--single">
 
+	{% if page.featured_image %}
 	<div class="hero__image" style="background-image: url({{ page.featured_image | relative_url }})">
 		<div class="hero__overlay"></div>
 	</div>
+	{% else %}
+	<div class="hero__image swirl" style="--swirl-background: {{ category.background }}; --swirl-colour: {{ category.swirl }}">
+		<div class="hero__overlay"></div>
+	</div>
+	{% endif %}
 
 	<div class="wrap">
 
+		{% include category-link.html slug=page.category %}
 		<h1>{{ page.title }}</h1>
-		<p>{{ page.date | date_to_long_string }}</p>
 
 	</div>
 
 </section>
 
-<section class="single">
+<section class="single single--blog">
 
 	<div class="wrap">
 
 		<article class="single-post">
 
+			<a class="back-link" href="{{ '/blog/' | relative_url }}">Back to the blog</a>
+
+			{% include byline.html post=page minutes=minutes %}
+
+			{% for slug in page.features %}
+			{% include person-card.html slug=slug label="Featured in this post" %}
+			{% endfor %}
+
 			{{ content }}
+
+			{% for slug in page.authors %}
+			{% include person-card.html slug=slug label="Written by" %}
+			{% endfor %}
 
 		</article>
 
 	</div>
 
 </section>
+
+{%- comment -%} Up to three more posts: same category first, then the most recent. {%- endcomment -%}
+{%- assign other_posts = site.posts | where_exp: "post", "post.url != page.url" -%}
+{%- assign same_category = other_posts | where: "category", page.category -%}
+{%- assign different_category = other_posts | where_exp: "post", "post.category != page.category" -%}
+{%- assign related = same_category | concat: different_category | slice: 0, 3 -%}
+{% if related.size > 0 %}
+<section class="related">
+
+	<div class="wrap">
+
+		<h2>Keep reading</h2>
+		<div class="blog-grid">
+			{% for post in related %}{% include post-card.html post=post %}{% endfor %}
+		</div>
+
+	</div>
+
+</section>
+{% endif %}

@@ -14,5 +14,5 @@ In the meantime, feel free to:
 
 - [Browse our speakers directory]({{ '/speakers/' | relative_url }})
 - [Learn more about our community]({{ '/about/' | relative_url }})
-- [Read our latest news]({{ '/news/' | relative_url }})
+- [Read our blog]({{ '/blog/' | relative_url }})
 - [Learn about our partners]({{ '/partners/' | relative_url }})

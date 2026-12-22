@@ -1,0 +1,65 @@
+---
+layout: default
+title: Blog
+description: Stories, news and know-how from the Women of Open Source community.
+featured_image: /images/home/photo-soocon.jpg
+permalink: /blog/
+redirect_from: /news/
+---
+
+<section class="hero hero--single">
+
+	<div class="hero__image" style="background-image: url({{ page.featured_image | relative_url }})">
+		<div class="hero__overlay"></div>
+	</div>
+
+	<div class="wrap">
+
+		<h1>Blog</h1>
+		<p>{{ page.description }}</p>
+
+	</div>
+
+</section>
+
+<section class="listing">
+
+	<div class="wrap">
+
+		<form class="blog-filter js-blog-filter" role="search" aria-label="Blog posts">
+			<label class="blog-filter__label" for="blog-search">Search the blog</label>
+			<input class="blog-filter__search" type="search" id="blog-search" name="q" placeholder="Try a topic, a title or an author" autocomplete="off">
+			<fieldset class="blog-filter__categories">
+				<legend class="sr-only">Category</legend>
+				<label><input type="radio" name="category" value="" checked><span>All posts</span></label>
+				{% for category in site.data.blog_categories %}
+				<label><input type="radio" name="category" value="{{ category.slug }}"><span>{{ category.title }}</span></label>
+				{% endfor %}
+			</fieldset>
+		</form>
+
+		<div class="blog-status">
+			<p class="js-blog-count" role="status">Showing {{ site.posts.size }} posts</p>
+			<button type="button" class="blog-status__clear js-blog-clear" hidden>Clear filters</button>
+		</div>
+
+		<div class="blog-grid">
+			{% for post in site.posts %}{% include post-card.html post=post lead=forloop.first %}{% endfor %}
+		</div>
+
+		<p class="blog-empty js-blog-empty" hidden>Nothing matches yet. Try a different word, or clear the filters to see every post.</p>
+
+		<div class="blog-invite">
+			<div>
+				<h2>Got something to share?</h2>
+				<p>Anyone can contribute a post, and first-time writers are very welcome.</p>
+			</div>
+			<a class="blog-invite__button" href="{{ '/blog/contribute/' | relative_url }}">Contribute a post</a>
+		</div>
+
+	</div>
+
+</section>
+
+<!-- Search and filter JS lives in js/personal.js (window.initBlogListing), called from
+pageFunctions() so it runs on both direct loads and AJAX page navigation. -->

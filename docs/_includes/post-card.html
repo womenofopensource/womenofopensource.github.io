@@ -1,0 +1,20 @@
+{%- comment -%}
+A blog post card. Set include.lead for the large version used for the latest post.
+{%- endcomment -%}
+{%- assign card = include.post -%}
+{%- assign card_category = site.data.blog_categories | where: "slug", card.category | first -%}
+{%- capture card_byline -%}{%- include byline.html post=card -%}{%- endcapture -%}
+{%- capture card_search -%}{{ card.title }} {{ card.description }} {{ card_category.title }} {{ card.tags | join: " " }} {{ card_byline }}{%- endcapture -%}
+<article class="blog-card js-blog-card{% if include.lead %} blog-card--lead js-blog-lead{% endif %}" data-category="{{ card.category }}" data-search="{{ card_search | strip_html | normalize_whitespace | escape_once }}">
+	{% if card.featured_image %}
+	<div class="blog-card__image" style="background-image: url({{ card.featured_image | relative_url }})"></div>
+	{% else %}
+	<div class="blog-card__image swirl" style="--swirl-background: {{ card_category.background }}; --swirl-colour: {{ card_category.swirl }}"></div>
+	{% endif %}
+	<div class="blog-card__content">
+		{% include category-link.html slug=card.category %}
+		<h2 class="blog-card__title"><a href="{{ card.url | relative_url }}">{{ card.title }}</a></h2>
+		<p>{{ card.description }}</p>
+		{{ card_byline }}
+	</div>
+</article>

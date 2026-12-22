@@ -131,7 +131,7 @@ docs/
 
 ### Adding Content
 
-**Blog Posts**: Create a new file in `_posts/` named `YYYY-MM-DD-title.md`
+**Blog Posts**: Create a new file in `_posts/` named `YYYY-MM-DD-title.md`. See [how to add a blog post](docs/_posts/README.md)
 
 **Speakers**: Add profiles to `_speakers/` with frontmatter for name, location, expertise, etc.
 

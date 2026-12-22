@@ -301,6 +301,102 @@
 		resetButton.addEventListener('click', resetFilters);
 	};
 
+	// - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - Blog listing
+
+	// Search + category filter for the blog. Same rules as the speakers directory: called
+	// from pageFunctions() on every page load, and does nothing when the form is absent.
+	// The current filter is kept in the address bar so a filtered view can be shared.
+	window.initBlogListing = function () {
+
+		var form = document.querySelector('.js-blog-filter');
+		if ( !form ) { return; }
+
+		var search = form.querySelector('[name="q"]');
+		var categories = Array.from(form.querySelectorAll('[name="category"]'));
+		var cards = Array.from(document.querySelectorAll('.js-blog-card'));
+		var lead = document.querySelector('.js-blog-lead');
+		var count = document.querySelector('.js-blog-count');
+		var empty = document.querySelector('.js-blog-empty');
+		var clear = document.querySelector('.js-blog-clear');
+		var listingPath = window.location.pathname;
+		var urlTimer;
+
+		// Ignore case and accents, so "silavapi" finds "Sīlavāpi"
+		function normalise(text) {
+			return text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+		}
+
+		function chosenCategory() {
+			return categories.filter(function (radio) { return radio.checked; })[0].value;
+		}
+
+		function chooseCategory(slug) {
+			var match = categories.filter(function (radio) { return radio.value === slug; })[0];
+			( match || categories[0] ).checked = true; // first radio is "All"
+		}
+
+		// Uses the browser's own replaceState, not History.js: the History.js version fires
+		// `statechange`, which would reload the page by AJAX on every keystroke. Passing
+		// history.state back in keeps the id History.js needs for back and forward.
+		function updateUrl() {
+			clearTimeout(urlTimer);
+			if ( window.location.pathname !== listingPath || !form.isConnected ) { return; }
+			var params = new URLSearchParams();
+			if ( chosenCategory() ) { params.set('category', chosenCategory()); }
+			if ( search.value.trim() ) { params.set('q', search.value.trim()); }
+			var query = params.toString();
+			window.history.replaceState(window.history.state, '', listingPath + ( query ? '?' + query : '' ));
+		}
+
+		function applyFilters() {
+			var words = normalise(search.value).split(/\s+/).filter(Boolean);
+			var category = chosenCategory();
+			var filtering = words.length > 0 || category !== '';
+			var shown = 0;
+
+			cards.forEach(function (card) {
+				var text = normalise(card.dataset.search);
+				var matches = ( !category || card.dataset.category === category ) &&
+					words.every(function (word) { return text.indexOf(word) !== -1; });
+				card.hidden = !matches;
+				if ( matches ) { shown++; }
+			});
+
+			// The latest post only gets the large slot on the unfiltered list. It is the same
+			// card with a class removed, so there is never a second copy to count or read out.
+			if ( lead ) { lead.classList.toggle('blog-card--lead', !filtering); }
+
+			count.textContent = 'Showing ' + ( filtering ? shown + ' of ' : '' ) + cards.length + ' posts';
+			empty.hidden = shown > 0;
+			clear.hidden = !filtering;
+		}
+
+		// Start from the address bar
+		var params = new URLSearchParams(window.location.search);
+		search.value = params.get('q') || '';
+		chooseCategory(params.get('category') || '');
+
+		form.addEventListener('input', function () {
+			applyFilters();
+			clearTimeout(urlTimer);
+			urlTimer = setTimeout(updateUrl, 300); // Safari limits how often this may be called
+		});
+		form.addEventListener('change', updateUrl); // also fires when leaving the search box
+		form.addEventListener('submit', function (e) {
+			e.preventDefault();
+			updateUrl();
+		});
+		clear.addEventListener('click', function () {
+			search.value = '';
+			chooseCategory('');
+			applyFilters();
+			updateUrl();
+			search.focus();
+		});
+
+		applyFilters();
+	};
+
 	// State change event
 	History.Adapter.bind(window,'statechange',function(){
 		var state = History.getState();
@@ -310,7 +406,13 @@
 		$('body').addClass('loading');
 
 		// Load the page
-		$('.page-loader').load( state.hash + ' .page__content', function() {
+		$('.page-loader').load( state.hash + ' .page__content', function(response, status) {
+
+			// Redirect pages and errors have no page content to swap in: load them normally
+			if ( status === 'error' || !$('.page-loader .page__content').length ) {
+				window.location.reload();
+				return;
+			}
 
 			// Scroll to top
 			$( 'body, html' ).animate({
@@ -648,6 +750,13 @@
 
 		// Wire up the speakers search/filters (no-op when not on the speakers page)
 		window.initSpeakersDirectory();
+
+
+
+		// - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - Blog
+
+		// Wire up the blog search and categories (no-op when not on the blog page)
+		window.initBlogListing();
 
 	}
 
